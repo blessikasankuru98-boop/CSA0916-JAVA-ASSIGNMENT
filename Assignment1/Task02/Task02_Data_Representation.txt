@@ -1,0 +1,114 @@
+TASK 02 – DATA REPRESENTATION
+
+PROJECT TITLE: CAMPUS SMART-PARKING SYSTEM
+
+1. INTRODUCTION
+
+Data representation is the process of selecting appropriate Java data types and data structures to store and manage information in the Campus Smart-Parking System.
+
+The system stores vehicle details, parking slot information, ticket details, parking fees, and user information.
+
+2. DATA TYPES USED
+
+| Data | Java Data Type | Purpose |
+| Vehicle Number | String | Stores registration number |
+| Owner Name | String | Stores vehicle owner's name |
+| Vehicle Type | String | Stores vehicle category |
+| Parking Fee | double | Stores parking charges |
+| Parking Duration | int | Stores duration in hours |
+| Floor Number | int | Stores parking floor |
+| Slot Number | int | Stores slot position |
+| Pass Validity | boolean | Checks whether a pass is valid |
+
+3. USE OF ARRAYS
+
+Arrays are used to store parking slot information.
+
+Example:
+
+String[] parkingSlots = new String[5];
+
+Each element represents one parking slot. An empty slot can be represented using null.
+
+4. USE OF TWO-DIMENSIONAL ARRAYS
+
+A two-dimensional array can represent parking floors and slots.
+
+Example:
+
+String[][] parkingSlots = new String[3][5];
+
+Here:
+- 3 represents the number of floors.
+- 5 represents the number of slots on each floor.
+- Each element stores the vehicle number occupying the slot.
+
+5. JAGGED ARRAYS
+
+A jagged array is an array in which each row can have a different number of elements.
+
+Example:
+
+int[] slotCapacity = {3, 4, 2};
+
+String[][] parkingSlots = new String[3][];
+
+for (int i = 0; i < slotCapacity.length; i++) {
+    parkingSlots[i] = new String[slotCapacity[i]];
+}
+
+Advantages:
+- Different floors can have different slot capacities.
+- Memory is allocated according to the required number of slots.
+- It is suitable for multi-level parking systems.
+
+6. ARRAYLIST
+
+ArrayList is a dynamic collection that can grow or shrink during program execution.
+
+Example:
+
+import java.util.ArrayList;
+
+ArrayList<String> vehicles = new ArrayList<>();
+
+vehicles.add("TN01A1234");
+vehicles.add("TN02B5678");
+
+System.out.println(vehicles);
+
+Advantages:
+- Dynamic size.
+- Easy insertion and deletion.
+- Provides useful collection methods.
+
+7. TYPE CASTING AND CONVERSION RISKS
+
+Type casting converts one data type into another.
+
+Example:
+
+double fee = 150.75;
+int amount = (int) fee;
+
+System.out.println(amount);
+
+Output:
+
+150
+
+The decimal portion is lost during conversion from double to int.
+
+Therefore, parking fees should use double to avoid unnecessary loss of decimal values.
+
+8. COMPARISON OF DATA STRUCTURES
+
+| Structure | Advantage | Limitation |
+| One-dimensional array | Simple and fast | Fixed size |
+| Two-dimensional array | Represents equal-sized floors | Same capacity per row |
+| Jagged array | Supports different floor capacities | Requires row-wise initialization |
+| ArrayList | Dynamic size | Slightly more overhead |
+
+9. CONCLUSION
+
+Appropriate data types and data structures help the Campus Smart-Parking System manage parking information efficiently. Jagged arrays are useful for representing floors with different slot capacities, while ArrayList provides flexibility for dynamically managing vehicle records.

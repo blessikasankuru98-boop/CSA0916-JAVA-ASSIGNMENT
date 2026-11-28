@@ -1,0 +1,84 @@
+TASK 01 – PROBLEM ANALYSIS
+
+PROJECT TITLE: CAMPUS SMART-PARKING SYSTEM
+
+1. INTRODUCTION
+
+The Campus Smart-Parking System is designed to manage vehicle parking inside a college campus. It provides an organized method for allocating parking slots, recording vehicle details, calculating parking fees, and releasing occupied slots.
+
+The system supports two-wheelers, cars, and electric vehicles. It also considers different categories of users, such as students, staff, and visitors.
+
+2. IDENTIFICATION OF OBJECTS
+
+The main objects identified in the system are:
+
+1. Vehicle – Stores vehicle number, vehicle type, and owner details.
+2. Car – Represents a car entering the parking facility.
+3. TwoWheeler – Represents a two-wheeler entering the facility.
+4. ElectricCar – Represents an electric vehicle requiring a charging slot.
+5. ParkingSlot – Represents an individual parking space.
+6. ParkingFloor – Represents a floor containing multiple parking slots.
+7. ParkingTicket – Stores ticket number, vehicle number, and entry time.
+8. ParkingFacility – Manages parking allocation and slot release.
+9. ParkingFeeCalculator – Calculates parking charges.
+10. VisitorPass – Stores visitor details and pass validity.
+
+3. IDENTIFICATION OF CLASSES
+
+The system can be implemented using the following Java classes:
+
+- Vehicle
+- Car
+- TwoWheeler
+- ElectricCar
+- ParkingSlot
+- ParkingFloor
+- ParkingTicket
+- ParkingFacility
+- ParkingFeeCalculator
+- VisitorPass
+
+4. BUSINESS RULES
+
+1. Every vehicle must have a unique vehicle registration number.
+2. A vehicle can occupy only one parking slot at a time.
+3. A parking slot cannot be allocated to more than one vehicle.
+4. A vehicle must be assigned an available slot.
+5. Students and staff with valid monthly passes can park without additional parking charges.
+6. Visitors must pay the applicable parking fee.
+7. Electric vehicles should be assigned charging slots when available.
+8. A parking slot becomes available after the vehicle is released.
+9. Parking fees are calculated according to vehicle type and parking duration.
+10. Invalid vehicle details and invalid slot numbers must be rejected.
+
+5. ASSUMPTIONS
+
+- The parking facility contains multiple floors.
+- Each floor may have a different number of parking slots.
+- Vehicle registration numbers are treated as unique identifiers.
+- Parking duration is calculated from entry and exit times.
+- The system uses Java arrays to represent parking slots.
+- Parking fees are calculated using predefined rates.
+- A visitor pass is valid only for its specified date.
+
+6. INPUTS AND OUTPUTS
+
+Inputs:
+- Vehicle registration number
+- Vehicle type
+- Owner category
+- Entry time
+- Exit time
+- Parking floor and slot details
+
+Outputs:
+- Allocated parking slot
+- Vehicle parking details
+- Parking fee
+- Slot availability
+- Parking ticket information
+- Visitor pass validation status
+
+7. CONCLUSION
+
+The Campus Smart-Parking System provides an organized solution for managing campus parking. Object-oriented programming concepts such as classes, objects, inheritance, encapsulation, polymorphism, and abstraction can be used to develop the system efficiently.
